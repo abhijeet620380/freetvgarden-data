@@ -3,8 +3,6 @@
 http://93.86.254.37:52935/live/web/playlist.m3u8
 #EXTINF:-1 tvg-id="DMSat.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/LdeA1Cn.png" group-title="Music",DM Sat
 http://85.14.32.26:8800/udp/239.100.10.40:5000
-#EXTINF:-1 tvg-id="IDJTV.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/btvyrzr.png" group-title="Music",IDJTV
-https://best-str.umn.cdn.united.cloud/stream?channel=idjhd&p=In$trum300na765ta&player=m3u8&sp=idjtv&stream=hp1400&u=idjtv
 #EXTINF:-1 tvg-id="InformerTV.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/9wdEHRf.png" group-title="News",Informer TV
 https://edge-rs-01.maksnet.tv/informertv-secure/web/playlist.m3u8
 #EXTINF:-1 tvg-id="KitchenTV.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/WcGKc4C.png" group-title="Cooking",Kitchen TV
@@ -37,8 +35,6 @@ https://tv.rtvnp.rs/stream.m3u8
 https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8
 #EXTINF:-1 tvg-id="SciFi.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/FPumwfg.png" group-title="Series",Sci Fi
 https://webtvstream.bhtelecom.ba/sci-fi.m3u8
-#EXTINF:-1 tvg-id="SuperTVSmederevo.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/IPe4ZdL.png" group-title="General",Super TV Smederevo
-https://183.giatvcdn.com/ssh101/ssh101/televizijasuper/playlist.m3u8
 #EXTINF:-1 tvg-id="TDIRadioTV.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/POdTmaD.png" group-title="Music",TDI Radio TV
 https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
 #EXTINF:-1 tvg-id="TVAS.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/LIUtEgD.png" group-title="General",TV AS
@@ -51,6 +47,8 @@ https://vod1.laki.eu/live/hram/index.m3u8
 https://live.jefimija.eu/hls/stream.m3u8
 #EXTINF:-1 tvg-id="TVKragujevac.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/j0UMFNs.png" group-title="General",TV Kragujevac
 https://edge-rs-03.maksnet.tv/rtvkg/uzivo/playlist.m3u8
+#EXTINF:-1 tvg-id="TVPanon.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/9ZKA4Gx.png" group-title="General",TV Panon
+https://stream2.nmih.hu:4102/live.m3u8
 #EXTINF:-1 tvg-id="TVPiKanal.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/8ugnFa3.png" group-title="General",TV Pi Kanal
 https://stream.pikanal.rs/pikanal/pgm.m3u8
 #EXTINF:-1 tvg-id="TVPirot.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/o5y1ok6.png" group-title="General",TV Pirot
