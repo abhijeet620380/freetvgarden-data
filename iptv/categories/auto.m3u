@@ -28,7 +28,9 @@ https://stream1.sersat.com/hls/garagetv.m3u8
 #EXTINF:-1 tvg-id="InTrouble.nl" tvg-country="NL" tvg-language="English" tvg-logo="https://i.imgur.com/a40chFI.png" group-title="Auto",InTrouble
 https://amg00861-amg00861c6-rlaxx-uk-3951.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Motorvision.de" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/v4kj8pI.png" group-title="Auto",Motorvision
-https://mvg-mv-xumo.otteravision.com/mvg/mv/mv.m3u8
+https://mvg-mv.otteravision.com/mvg/mv/mv_1080p.m3u8
+#EXTINF:-1 tvg-id="MotorvisionPlus.de" tvg-country="DE" tvg-language="English" tvg-logo="https://i.imgur.com/5cs5GkJ.png" group-title="Auto",Motorvision+
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVCars.us" tvg-country="US" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/69c592dff0f1a7d732dc6e36/colorLogoSVG_1774557827332.svg" group-title="Auto",Pluto TV Cars
 https://jmp2.uk/plu-69c592dff0f1a7d732dc6e36.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMotor.de" tvg-country="DE" tvg-language="Spanish" tvg-logo="https://images.pluto.tv/channels/6080345ebb49b90007ce0baf/colorLogoSVG.svg" group-title="Auto",Pluto TV Motor
@@ -49,3 +51,5 @@ https://linear-1683.frequency.stream/mt/vizio/1683/hls/master/playlist.m3u8
 https://jmp2.uk/plu-638e10220aa6a6000726979f.m3u8
 #EXTINF:-1 tvg-id="TVNTurbo.pl" tvg-country="PL" tvg-language="Polish" tvg-logo="https://i.imgur.com/4qtR66S.png" group-title="Auto",TVN Turbo
 http://91.226.96.110:5555/tvnturbo/index.m3u8
+#EXTINF:-1 tvg-id="wedotvCars.ch" tvg-country="CH" tvg-language="English" tvg-logo="https://i.imgur.com/tzLxfjw.png" group-title="Auto",wedotv Cars
+https://a-cdn.klowdtv.com/live3/cars_720p/playlist.m3u8
