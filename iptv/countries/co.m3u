@@ -51,8 +51,6 @@ http://131.221.41.94/hls/canal2.m3u8
 http://190.109.2.92:8000/play/a00z/index.m3u8
 #EXTINF:-1 tvg-id="CanalMasTelevision.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/ODMa27W.jpg" group-title="General",Canal Mas Television
 https://movil.ejeserver.com/live/teledoradahd.m3u8
-#EXTINF:-1 tvg-id="CanalNets.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/edaAexc.png" group-title="Entertainment",Canal Nets
-https://movil.ejeserver.com/live/nets.m3u8
 #EXTINF:-1 tvg-id="CanalOracionConSon.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/rfnFqU3.png" group-title="Religious",Canal Oracion Con Son
 https://canal.mediaserver.com.co/live/oracionconson.m3u8
 #EXTINF:-1 tvg-id="CanalRCN.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/5PhTaHp.png" group-title="General",Canal RCN
@@ -85,6 +83,8 @@ https://cdn1.cmbcolombia.tv/bethesda/video.m3u8
 https://movil.ejeserver.com/live/cncbuga.m3u8
 #EXTINF:-1 tvg-id="CNCPereira.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/5vJ0aXH.png" group-title="General",CNC Pereira
 https://cloudvideo.servers10.com:8081/latinchaneltv/index.m3u8
+#EXTINF:-1 tvg-id="CNCSantanderdeQuilichao.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="General",CNC Santander de Quilichao
+https://movil.ejeserver.com/live/cncsantander.m3u8
 #EXTINF:-1 tvg-id="CNCTulua.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/NCzpcqm.png" group-title="General",CNC Tulua
 https://live.amelbatv.co:81/cnctulualive/index.fmp4.m3u8
 #EXTINF:-1 tvg-id="Cristovision.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/XIhCUY9.png" group-title="Religious",Cristovision
@@ -107,18 +107,10 @@ https://movil.ejeserver.com/live/lamoradatv.m3u8
 https://stmv2.voxtvhd.com.br/marsella/marsella/playlist.m3u8
 #EXTINF:-1 tvg-id="MasMusicaFM.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/tCg7owd.png" group-title="Music",MasMusica FM
 https://movil.ejeserver.com/live/masmusica.m3u8
-#EXTINF:-1 tvg-id="MemoriasdelCorazon.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/sVLDzzM.png" group-title="Music",Memorias del Corazon
-http://190.60.41.52:25000/play/a051/index.m3u8
 #EXTINF:-1 tvg-id="MemoriasTVClassic.co" tvg-country="CO" tvg-language="English" tvg-logo="https://i.imgur.com/tLTQLnv.png" group-title="Music",Memorias TV Classic
 http://190.60.41.52:25000/play/a050/index.m3u8
-#EXTINF:-1 tvg-id="MemoriasTVFilm.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/vNfjW6Y.png" group-title="Movies",Memorias TV Film
-http://190.60.41.52:25000/play/a052/index.m3u8
-#EXTINF:-1 tvg-id="MemoriasTVSeries.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/ohCSMhY.png" group-title="Series",Memorias TV Series
-http://190.60.41.52:25000/play/a053/index.m3u8
 #EXTINF:-1 tvg-id="MemoriasTVToons.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/2fiiNCz.png" group-title="Kids",Memorias TV Toons
 http://190.60.41.52:25000/play/a054/index.m3u8
-#EXTINF:-1 tvg-id="MemoriasTVTropical.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/Y9GFDcV.png" group-title="Music",Memorias TV Tropical
-http://190.60.41.52:25000/play/a055/index.m3u8
 #EXTINF:-1 tvg-id="Momento24.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/kLy6w9e.jpeg" group-title="News",Momento24
 https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
 #EXTINF:-1 tvg-id="NoticiasRCN.co" tvg-country="CO" tvg-language="Spanish" tvg-logo="https://i.imgur.com/FMX4QCM.png" group-title="News",Noticias RCN
