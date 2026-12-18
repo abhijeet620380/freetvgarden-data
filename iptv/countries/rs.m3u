@@ -1,6 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="IDJTV.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/btvyrzr.png" group-title="Music",IDJTV
-https://best-str.umn.cdn.united.cloud/stream?channel=idjhd&p=In$trum300na765ta&player=m3u8&sp=idjtv&stream=hp1400&u=idjtv
 #EXTINF:-1 tvg-id="KitchenTV.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/WcGKc4C.png" group-title="Cooking",Kitchen TV
 http://213.91.179.28:8000/play/a03n
 #EXTINF:-1 tvg-id="KTV.rs" tvg-country="RS" tvg-language="Serrano" tvg-logo="https://www.ktv.rs/wp-content/uploads/2024/03/KTV-LOGO-ZA-SAJT.png" group-title="General",KTV
@@ -27,6 +25,8 @@ https://webtvstream.bhtelecom.ba/rts_svet.m3u8
 http://212.200.230.50:1935/RTV/rtv1/playlist.m3u8
 #EXTINF:-1 tvg-id="RTV2.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/skpr66t.png" group-title="General",RTV 2
 http://212.200.230.50:1935/RTV/rtv2/playlist.m3u8
+#EXTINF:-1 tvg-id="RTVNoviPazar.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/NpyRVyC.png" group-title="General",RTV Novi Pazar
+https://tv.rtvnp.rs/stream.m3u8
 #EXTINF:-1 tvg-id="SandzakTV.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/lm9Fgsp.png" group-title="General",Sandzak TV
 https://streaming.iptv.nextfiber.rs/nxt004/master.m3u8
 #EXTINF:-1 tvg-id="SciFi.rs" tvg-country="RS" tvg-language="Serbian" tvg-logo="https://i.imgur.com/FPumwfg.png" group-title="Series",Sci Fi
